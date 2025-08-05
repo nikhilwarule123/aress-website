@@ -1,0 +1,1147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aress Clone with Slider</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* ================= Fourth Page: Our Services =================== */
+
+        .our-services {
+            padding: 60px 20px;
+            text-align: center;
+            background-color: #ffffff;
+            font-family: Arial, sans-serif;
+        }
+
+        .section-title {
+            font-size: 28px;
+            color: #00a9e0;
+            margin-bottom: 10px;
+        }
+
+        .section-subtitle h3 {
+            font-size: 24px;
+            font-weight: 600;
+            color: #000;
+            margin-bottom: 5px;
+        }
+
+        .section-subtitle p {
+            font-size: 16px;
+            color: #555;
+            margin-bottom: 40px;
+        }
+
+        .service-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            padding-bottom: 10px;
+        }
+
+        .service-card {
+            flex: 0 0 calc(25% - 30px);
+            max-width: 260px;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+            transition: transform 0.3s;
+            background-color: #000;
+        }
+
+        .service-card img {
+            width: 100%;
+            height: 170px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 15px;
+            color: #fff;
+            background: linear-gradient(to bottom, transparent, #000);
+        }
+
+        .card-content h4 {
+            margin: 0 0 10px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .card-content p {
+            font-size: 14px;
+            line-height: 1.4;
+            margin-bottom: 10px;
+        }
+
+        .card-content a {
+            color: #00bfff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Scrollbar Styling */
+        .service-container::-webkit-scrollbar {
+            height: 8px;
+        }
+
+        .service-container::-webkit-scrollbar-thumb {
+            background: #aaa;
+            border-radius: 4px;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .service-card {
+                flex: 0 0 80%;
+                max-width: 80%;
+            }
+
+            .section-title {
+                font-size: 24px;
+            }
+
+            .section-subtitle h3 {
+                font-size: 20px;
+            }
+
+            .card-content h4 {
+                font-size: 16px;
+            }
+
+            .card-content p {
+                font-size: 13px;
+            }
+        }
+
+
+        /* five page css  */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f5f5f5;
+            margin: 0;
+            padding: 0;
+            color: #222;
+        }
+
+        .partnerships {
+            max-width: 1200px;
+            margin: 60px auto;
+            padding: 0 20px;
+            text-align: center;
+        }
+
+        .partnerships h2 {
+            font-size: 28px;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 16px;
+            color: #555;
+            margin-bottom: 40px;
+        }
+
+        .partners-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            justify-content: center;
+        }
+
+        .partner-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+        }
+
+        .partner-item img {
+            width: 80px;
+            height: auto;
+            object-fit: contain;
+        }
+
+        .partner-item h3 {
+            font-size: 18px;
+            color: #0077b6;
+            margin-bottom: 8px;
+        }
+
+        .partner-item p {
+            font-size: 14px;
+            text-align: left;
+            margin: 0;
+            color: #333;
+        }
+
+        /* six page */
+        .why-us-section {
+            text-align: center;
+            padding: 60px 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .why-us-section h2 {
+            color: #0095da;
+            font-size: 28px;
+            text-transform: uppercase;
+            position: relative;
+            display: inline-block;
+            margin-bottom: 40px;
+        }
+
+        .why-us-section h2::after {
+            content: '';
+            display: block;
+            width: 40px;
+            height: 2px;
+            background: #0095da;
+            margin: 8px auto 0;
+        }
+
+        .highlights {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .highlight-item {
+            width: 150px;
+        }
+
+        .highlight-item img {
+            height: 40px;
+            margin-bottom: 10px;
+        }
+
+        .highlight-item h4 {
+            margin: 10px 0 5px;
+            font-size: 16px;
+            color: #000;
+        }
+
+        .highlight-item p {
+            font-size: 14px;
+            color: #000;
+            margin: 0;
+        }
+
+        .description {
+            max-width: 900px;
+            margin: 0 auto 50px;
+            font-size: 16px;
+            color: #333;
+        }
+
+        .bottom-icons {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 40px;
+        }
+
+        .icon-item {
+            text-align: center;
+            width: 160px;
+        }
+
+        .icon-item img {
+            height: 40px;
+            margin-bottom: 10px;
+        }
+
+        .icon-item p {
+            font-size: 14px;
+            color: #000;
+            margin: 0;
+            font-weight: 600;
+        }
+
+        @media (max-width: 768px) {
+
+            .highlight-item,
+            .icon-item {
+                width: 100%;
+            }
+        }
+
+        /* seven page */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f7f7f7;
+            margin: 0;
+            padding: 40px;
+        }
+
+        .container {
+            display: flex;
+            align-items: flex-start;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .text-box {
+            background: white;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            padding: 30px;
+            width: 400px;
+        }
+
+        .text-box h4 {
+            color: #0066cc;
+            margin-bottom: 10px;
+            border-bottom: 2px solid #0066cc;
+            display: inline-block;
+        }
+
+        .text-box h2 {
+            margin: 0;
+            font-size: 28px;
+            font-weight: 700;
+        }
+
+        .text-box p {
+            font-size: 16px;
+            line-height: 1.6;
+            margin-top: 20px;
+        }
+
+        .steps {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .step {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 120px;
+            text-align: center;
+        }
+
+        /* used to circle and bottom */
+        .circle {
+            width: 80px;
+            height: 80px;
+
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+
+        .step p {
+            margin-top: 10px;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        /* Gradient colors for each step */
+        .one {
+            background: linear-gradient(to bottom, #f39c12, #e67e22);
+        }
+
+        .two {
+            background: linear-gradient(to bottom, #e74c3c, #e67e22);
+        }
+
+        .three {
+            background: linear-gradient(to bottom, #e91e63, #c2185b);
+        }
+
+        .four {
+            background: linear-gradient(to bottom, #8e24aa, #5e35b1);
+        }
+
+        .five {
+            background: linear-gradient(to bottom, #3f51b5, #1a237e);
+        }
+
+        .six {
+            background: linear-gradient(to bottom, #006064, #004d40);
+        }
+
+        /* eight page */
+        body {
+            margin: 0;
+            padding: 40px;
+            background-color: #f4f4f4;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            justify-content: center;
+            align-items: flex-start;
+        }
+
+        .info-card {
+            background-color: #222;
+            color: #fff;
+            padding: 30px 25px;
+            border-radius: 16px;
+            max-width: 400px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+        }
+
+        .info-card h2 {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .info-card h2::after {
+            content: '';
+            display: block;
+            width: 40px;
+            height: 2px;
+            background-color: #00aaff;
+            margin-top: 6px;
+        }
+
+        .info-card p {
+            font-size: 14px;
+            line-height: 1.6;
+            margin-bottom: 10px;
+        }
+
+        .logos {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+            gap: 20px;
+            max-width: 700px;
+        }
+
+        .logos img {
+            width: 100%;
+            max-width: 120px;
+            height: auto;
+            display: block;
+            object-fit: contain;
+            background-color: white;
+            padding: 10px;
+            border-radius: 8px;
+            box-shadow: 0 0 4px rgba(0, 0, 0, 0.1);
+        }
+
+        @media screen and (max-width: 768px) {
+            .container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .info-card {
+                max-width: 90%;
+            }
+
+            .logos {
+                justify-items: center;
+            }
+        }
+
+        /* nine page */
+        * {
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            margin: 0;
+            background: #f1f1f1;
+            padding: 40px;
+        }
+
+        .contact-container {
+            background: white;
+            padding: 40px;
+            max-width: 1000px;
+            margin: auto;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+            border-radius: 12px;
+        }
+
+        .contact-container h2 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .contact-container p {
+            color: #444;
+            font-size: 15px;
+            margin-bottom: 20px;
+        }
+
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .row input,
+        .row textarea {
+            flex: 1;
+            min-width: 240px;
+            padding: 12px;
+            font-size: 15px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
+        textarea {
+            resize: vertical;
+        }
+
+        .file-upload {
+            align-items: center;
+        }
+
+        .file-label {
+            background: #e0e0e0;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .file-name {
+            margin-left: 10px;
+            color: #555;
+            font-size: 14px;
+        }
+
+        .file-note {
+            font-size: 13px;
+            color: #444;
+        }
+
+        .checkbox-container {
+            display: flex;
+            align-items: flex-start;
+            font-size: 14px;
+            gap: 8px;
+            margin-left: -100px;
+        }
+
+        .checkbox-container input {
+            margin-top: 2px;
+
+        }
+
+        /* text margin left */
+
+        .checkbox-container span {
+            line-height: 1.4;
+            margin-left: -120px;
+        }
+
+        .captcha {
+            margin-top: 10px;
+        }
+
+        .fake-captcha {
+            background: #eee;
+            padding: 20px;
+            border-radius: 6px;
+            text-align: center;
+            color: #555;
+            border: 1px solid #ccc;
+        }
+
+        .submit-btn {
+            text-align: center;
+        }
+
+        .submit-btn button {
+            background: #009de0;
+            color: white;
+            font-weight: bold;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background 0.3s ease;
+        }
+
+        .submit-btn button:hover {
+            background: #007bb5;
+        }
+
+        /* page 10 */
+        .footer {
+            background-color: #101828;
+            color: #fff;
+            font-family: Arial, sans-serif;
+            padding: 40px 20px 20px;
+        }
+
+        .footer-top {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 30px;
+            border-bottom: 1px solid #2e3b4e;
+            padding-bottom: 30px;
+        }
+
+        .footer-logo-contact {
+            flex: 1 1 250px;
+        }
+
+        .footer-logo {
+            width: 120px;
+            margin-bottom: 10px;
+        }
+
+        .footer-links {
+            display: flex;
+            flex: 2 1 500px;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .footer-links div h4 {
+            font-size: 16px;
+            margin-bottom: 10px;
+            color: #fff;
+        }
+
+        .footer-links ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .footer-links li {
+            font-size: 14px;
+            margin-bottom: 6px;
+            color: #ccc;
+        }
+
+        .footer-badges {
+            flex: 1 1 250px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .footer-badges img {
+            width: 80px;
+            margin: 5px;
+        }
+
+        .small-note {
+            font-size: 12px;
+            color: #aaa;
+            text-align: center;
+            margin-top: 10px;
+        }
+
+        .footer-bottom {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            font-size: 13px;
+            color: #ccc;
+            margin-top: 20px;
+        }
+
+        .footer-bottom-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            list-style: none;
+            padding: 0;
+            margin-top: 10px;
+        }
+
+        .footer-bottom-links a {
+            color: #ccc;
+            text-decoration: none;
+        }
+
+        .footer-bottom-links a:hover {
+            text-decoration: underline;
+        }
+    </style>
+
+
+</head>
+
+<body>
+    <!-- Top contact bar -->
+    <header class="top-bar">
+        <div class="top-contact">
+            <span>📧 info@aress.com</span>
+            <!-- <span>🇮🇳 +91 253 6630710</span>
+            <span>🇺🇸 781.258.1274</span>
+            <span>🇬🇧 +44 (0) 7446 87 37 97</span> -->
+        </div>
+    </header>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">aress</div>
+        <ul class="nav-links">
+            <li>Home</li>
+            <li>Services</li>
+            <li>Platforms</li>
+            <li>Success Stories</li>
+            <li>Company</li>
+            <li>Career</li>
+            <li>Blog</li>
+            <li><button class="contact-btn">Contact Us</button></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <h1>Empowering Growth</h1>
+            <p>Navigating complexity with vast experience and knowledge.</p>
+        </div>
+    </section>
+
+    <div class="inquiry-button">INQUIRY</div>
+
+    <!-- 2nd Page -->
+    <section class="who-we-are">
+        <h2><span class="blue-text">WHO WE ARE</span></h2>
+        <div class="divider"></div>
+        <h2><strong>Tech Savvy</strong> | <span>Business Smart</span></h2>
+        <div class="who-we-are-content">
+            <div class="left">
+                <p><strong>Aress combines innovation, expertise, intelligence, and reliability to create long-lasting
+                        trust and value for their clients</strong>.</p>
+            </div>
+            <div class="right">
+                <p>We have a strong track record of over 25 years in offering the most comprehensive and prudent IT
+                    services to technology-led businesses around the globe.</p>
+            </div>
+        </div>
+        <button class="read-more-btn">Read more</button>
+    </section>
+
+    <!-- 3rd Page -->
+    <section class="aress-difference">
+        <h2><span class="blue-text">ARESS DIFFERENCE</span></h2>
+        <div class="divider"></div>
+        <p class="aress-subtext">
+            We focus on the client’s needs and on fulfilling our commitments. Our customer-focused mindset and
+            value-added approach really set us apart.
+        </p>
+        <div class="difference-cards">
+            <div class="card">
+                <img src="sett.jpg" alt="Establishment Icon">
+                <h3>1999</h3>
+                <p>Establishment Year</p>
+            </div>
+            <div class="card">
+                <img src="proje.jpg" alt="Projects Icon">
+                <h3>1500</h3>
+                <p>Projects Completed</p>
+            </div>
+            <div class="card">
+                <img src="tech.jpg" alt="Staff Icon">
+                <h3>800+</h3>
+                <p>Technical Staff</p>
+            </div>
+            <div class="card">
+                <img src="map.jpg" alt="Locations Icon">
+                <h3>Locations</h3>
+                <p>INDIA, USA, UK</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4th Page: Our Services -->
+    <section class="our-services">
+        <h2 class="section-title">OUR SERVICES</h2>
+        <!-- under line used  -->
+        <div class="divider"></div>
+        <div class="section-subtitle">
+            <h3>We believe in delivering value to customers and building strong partnerships</h3>
+            <p>by following best practices and managing business with integrity.</p>
+        </div>
+
+        <div class="service-container">
+            <!-- Card 1 -->
+            <div class="service-card">
+                <img src="digital.jpg" alt="Digital Transformation" />
+                <div class="card-content">
+                    <h4>Digital Transformation</h4>
+                    <p>Reduce costs, increase agility, and stay ahead of your competition...</p>
+                    <a href="#">Read More →</a>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="service-card">
+                <img src="gen.jpg" alt="GenAI & Data Engineering" />
+                <div class="card-content">
+                    <h4>GenAI & Data Engineering</h4>
+                    <p>Data-driven insights and automation to enhance efficiency, foster innovation...</p>
+                    <a href="#">Read More →</a>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="service-card">
+                <img src="supprt.jpg" alt="24x7 Technical Support" />
+                <div class="card-content">
+                    <h4>24x7 Technical Support</h4>
+                    <p>Our team ensures prompt issue resolution, keeping your operations running...</p>
+                    <a href="#">Read More →</a>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="service-card">
+                <img src="cyber.jpg" alt="Cyber Security" />
+                <div class="card-content">
+                    <h4>Cyber Security</h4>
+                    <p>Protecting your digital world with cutting-edge cybersecurity solutions...</p>
+                    <a href="#">Read More →</a>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- five page -->
+    <section class="partnerships">
+        <h2>Strong Network of Platform Partnerships</h2>
+        <p class="subtitle">To help you make the most of your digital presence and accelerate your digital
+            transformation.</p>
+
+        <div class="partners-grid">
+            <!-- Partner 1 -->
+            <div class="partner-item">
+                <img src="salesforce.jpg" alt="Salesforce" />
+                <div>
+                    <h3>Salesforce</h3>
+                    <p>Our Salesforce practice can help you with all your consulting, implementation and support service
+                        requirements with Salesforce.</p>
+                </div>
+            </div>
+
+            <!-- Partner 2 -->
+            <div class="partner-item">
+                <img src="servicebuild.jpg" alt="ServiceNow" />
+                <div>
+                    <h3>ServiceNow Platform Partner</h3>
+                    <p>ServiceNow provides a suite of automation and productivity tools that can help streamline
+                        processes and reduce manual effort.</p>
+                </div>
+            </div>
+
+            <!-- Partner 3 -->
+            <div class="partner-item">
+                <img src="microsoft.jpg" alt="Microsoft" />
+                <div>
+                    <h3>Microsoft Solutions Partner</h3>
+                    <p>Being a Microsoft partner we have access to the latest Microsoft technologies, products and their
+                        technical support.</p>
+                </div>
+            </div>
+
+            <!-- Partner 4 -->
+            <div class="partner-item">
+                <img src="aws.jpg" alt="AWS" />
+                <div>
+                    <h3>AWS Partner Network</h3>
+                    <p>AWS is designed to be highly reliable and available, with features like automatic scaling,
+                        monitoring and managed backups.</p>
+                </div>
+            </div>
+
+
+        </div>
+    </section>
+    <!-- 6 th page -->
+    <section class="why-us-section">
+        <h2>WHY US</h2>
+
+        <div class="highlights">
+            <div class="highlight-item">
+                <img src="25yar.jpg" alt="25 Years">
+                <h4>25 Years</h4>
+                <p>25 Years in Industry</p>
+            </div>
+            <div class="highlight-item">
+                <img src="setting.jpg" alt="800+ Staff">
+                <h4>800+ Technical Staff</h4>
+            </div>
+            <div class="highlight-item">
+                <img src="cirtficate.jpg" alt="ISO Certified">
+                <h4>ISO, CMMi Level 3</h4>
+                <p>Processes</p>
+            </div>
+            <div class="highlight-item">
+                <img src="insurance.jpg" alt="Quality Assurance">
+                <h4>Quality Assurance</h4>
+            </div>
+            <div class="highlight-item">
+                <img src="ontimedelivery.jpg" alt="On Time Delivery">
+                <h4>On Time Delivery</h4>
+            </div>
+            <div class="highlight-item">
+                <img src="agile.jpg" alt="Agile Methodology">
+                <h4>Agile Methodology</h4>
+            </div>
+        </div>
+
+        <p class="description">
+            Our experience, forged through dedication, learning, and overcoming challenges, empowers us to innovate and
+            deliver unparalleled solutions while fostering lasting relationships.
+        </p>
+
+        <div class="bottom-icons">
+            <div class="icon-item">
+                <img src="5star.jpg" alt="5 Star CSAT">
+                <p>5 Star CSAT</p>
+            </div>
+            <div class="icon-item">
+                <img src="cirtficate.jpg" alt="ISO 27001">
+                <p>ISO 27001 Certification</p>
+            </div>
+            <div class="icon-item">
+                <img src="location.jpg" alt="Locations">
+                <p>Locations – INDIA, USA, UK</p>
+            </div>
+            <div class="icon-item">
+                <img src="sorucecode.jpg" alt="Source Code">
+                <p>Source Code Delivery to Clients</p>
+            </div>
+            <div class="icon-item">
+                <img src="microsofts.jpg" alt="Microsoft Gold">
+                <p>Microsoft Gold Partner</p>
+            </div>
+            <div class="icon-item">
+                <img src="projectmanager.jpg" alt="Dedicated PM">
+                <p>Dedicated Project Manager</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- seven page -->
+    <div class="container">
+        <div class="text-box">
+            <h4>HOW WE WORK</h4>
+            <h2>Software<br>Development Process</h2>
+            <p>
+                The process typically begins with comprehensive planning, where project goals,
+                requirements, and timelines are defined clearly.
+            </p>
+            <p>
+                Our process emphasizes flexibility, adaptability, and a customer-centric approach,
+                ultimately leading to the delivery of successful software solutions that meet or
+                exceed stakeholder requirements.
+            </p>
+        </div>
+
+        <div class="steps">
+            <div class="step">
+                <div class="circle one">01</div>
+                <p>Requirements<br>Gathering</p>
+            </div>
+            <div class="step">
+                <div class="circle two">02</div>
+                <p>Creating/revising<br>SOW & proposal</p>
+            </div>
+            <div class="step">
+                <div class="circle three">03</div>
+                <p>Proposal<br>Walkthrough & Q&A</p>
+            </div>
+            <div class="step">
+                <div class="circle four">04</div>
+                <p>MSA Signing &<br>Proposal Approval</p>
+            </div>
+            <div class="step">
+                <div class="circle five">05</div>
+                <p>Project<br>Implementation</p>
+            </div>
+            <div class="step">
+                <div class="circle six">06</div>
+                <p>Ongoing<br>Support & Maintenance</p>
+            </div>
+        </div>
+    </div>
+
+    <br></br>
+    <!--eight page  -->
+    <div class="container">
+        <div class="info-card">
+            <h2>STRATEGIC PARTNERS</h2>
+            <p>We work to improve the customer experience by providing access to the latest technologies and trends. Our
+                strategic partnerships allow us to stay ahead of the competition, enabling us to offer a more
+                comprehensive range of offerings to our clients.</p>
+            <p>Through our collaboration with partners, we are able to meet the needs of clients more quickly and
+                effectively.</p>
+        </div>
+
+        <div class="logos">
+            <img src="salesforce.jpg" alt="Salesforce" />
+
+
+
+            <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg"
+                alt="Microsoft Solutions Partner">
+            <img src="salesforce.jpg" alt="Salesforce" />
+            <img src="microsofts.jpg" alt="Microsoft Gold">
+            <img src="microsoft.jpg" alt="Microsoft" />
+            <img src="microsofts.jpg" alt="Microsoft Gold">
+        </div>
+    </div>
+
+    <br>
+    </br>
+    <!-- nine page -->
+    <div class="contact-container">
+        <h2>Contact Us</h2>
+        <p>Please complete the form below, and our representative will get in touch with you.</p>
+
+        <form class="contact-form">
+            <div class="row">
+                <input type="text" placeholder="Name*" required>
+                <input type="email" placeholder="Email*" required>
+                <textarea placeholder="Message*" rows="5" required></textarea>
+            </div>
+
+            <div class="row">
+                <input type="text" placeholder="Country code*" required>
+                <input type="tel" placeholder="Phone number*" required>
+            </div>
+
+            <div class="row">
+                <input type="text" placeholder="Company*" required>
+                <input type="text" placeholder="Designation">
+            </div>
+
+            <div class="row file-upload">
+                <input type="file" id="file" hidden>
+                <label for="file" class="file-label">Choose File</label>
+                <span class="file-name">No file chosen</span>
+            </div>
+            <p class="file-note">
+                Please upload file with extension: jpeg, jpg, png, pdf, doc, docx, ppt, pptx, xls, xlsx, zip.<br>
+                The uploaded file size should not exceed 2MB.
+            </p>
+            <div class="row">
+                <label class="checkbox-container">
+                    <input type="checkbox" required>
+                    <span>By clicking on this you agree to our <a href="#">Terms and Conditions</a> and you have read
+                        our <a href="#">Privacy Policy</a>.</span>
+                </label>
+            </div>
+
+
+
+            <div class="row submit-btn">
+                <button type="submit">SUBMIT</button>
+            </div>
+        </form>
+    </div>
+    <script src="script.js"></script>
+
+
+    <!-- page 10  -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-logo-contact">
+                <img src="componylogo.jpg" alt="aress logo" class="footer-logo" />
+                <p><strong>Email:</strong> nikhil915894@gmail.com</p>
+                <p><strong>US:</strong> 9158946646 🇺🇸</p>
+                <p><strong>UK:</strong> 9130090358</p>
+                <p><strong>India:</strong> +91 253 6630701, +91 20 6741 2206 🇮🇳</p>
+            </div>
+
+            <div class="footer-links">
+                <div>
+                    <h4>SERVICES</h4>
+                    <ul>
+                        <li>Digital Transformation</li>
+                        <li>GenAI & Data Engineering</li>
+                        <li>24x7 Technical Support</li>
+                        <li>Cyber Security</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>PLATFORMS</h4>
+                    <ul>
+                        <li>Salesforce</li>
+                        <li>ServiceNow</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>SUCCESS STORIES</h4>
+                    <ul>
+                        <li>Case studies</li>
+                        <li>Testimonials</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>COMPANY</h4>
+                    <ul>
+                        <li>About Us</li>
+                        <li>Our Team</li>
+                        <li>Career</li>
+                        <li>Contact Us</li>
+                        <li>Newsletter Archive</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-badges">
+                <img src="cirtficate.jpg" alt="ISO Certified">
+
+                <img src="cirtficateimg.jpg" alt="Top Mobile App">
+                <p class="small-note">Officially featured as a leading mobile app developer in India</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 Software & Education Technologies (P) Ltd. All rights reserved.</p>
+            <ul class="footer-bottom-links">
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms of Services</a></li>
+                <li><a href="#">Sitemap</a></li>
+                <li><a href="#">Career</a></li>
+            </ul>
+        </div>
+    </footer>
+
+</body>
+
+</html>
