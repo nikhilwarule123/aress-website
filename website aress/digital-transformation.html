@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Transformation - Aress</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f9f9f9;
+            color: #333;
+        }
+
+        /* Hero Section 1st page*/
+        .hero1 {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: #111;
+            color: white;
+            padding: 10px;
+            flex-wrap: wrap;
+        }
+
+        .hero-text {
+            max-width: 600px;
+        }
+
+        .hero h1 {
+            font-size: 32px;
+            margin: 0;
+            border-left: 4px solid #0d9ee4;
+            padding-left: 10px;
+        }
+
+        .hero p {
+            margin: 15px 0;
+            line-height: 1.5;
+        }
+
+        .hero button {
+            background: #0d9ee4;
+            color: 0d9ee4;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .hero img {
+            max-width: 400px;
+            width: 50%;
+        }
+
+        /* Breadcrumb */
+        .breadcrumb {
+            background: #fff;
+            padding: 10px 20px;
+            font-size: 14px;
+        }
+
+        .breadcrumb a {
+            text-decoration: none;
+            color: #0d9ee4;
+        }
+
+        .breadcrumb span {
+            color: #666;
+        }
+
+        /* Content */
+        .content {
+            padding: 20px;
+            max-width: 900px;
+            margin: auto;
+            background: white;
+        }
+
+        .content p {
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+
+        /* Service Box */
+        .service-box {
+            display: flex;
+            align-items: flex-start;
+            background: #fff;
+            border-radius: 8px;
+            padding: 15px;
+            margin-top: 20px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .service-icon {
+            font-size: 30px;
+            margin-right: 15px;
+            color: #0d9ee4;
+        }
+
+        .service-box h3 {
+            margin: 0;
+            color: #0d9ee4;
+        }
+
+        .service-box p {
+            margin-top: 5px;
+            font-size: 14px;
+            color: #555;
+        }
+
+
+
+        /* nine page */
+        * {
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            margin: 0;
+            background: #f1f1f1;
+            padding: 40px;
+        }
+
+        .contact-container {
+            background: white;
+            padding: 40px;
+            max-width: 1000px;
+            margin: auto;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+            border-radius: 12px;
+        }
+
+        .contact-container h2 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .contact-container p {
+            color: #444;
+            font-size: 15px;
+            margin-bottom: 20px;
+        }
+
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .row input,
+        .row textarea {
+            flex: 1;
+            min-width: 448px;
+            padding: 12px;
+            font-size: 15px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
+        textarea {
+            resize: vertical;
+        }
+
+        .file-upload {
+            align-items: center;
+        }
+
+        .file-label {
+            background: #e0e0e0;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .file-name {
+            margin-left: 10px;
+            color: #555;
+            font-size: 14px;
+        }
+
+        .file-note {
+            font-size: 13px;
+            color: #444;
+        }
+
+        .checkbox-container {
+            display: flex;
+            align-items: center;
+
+            font-size: 14px;
+            gap: 0px;
+            margin-left: -5px;
+        }
+
+        .checkbox-container input {
+            margin: 0;
+
+        }
+
+
+        /* ten page */
+        .footer {
+            background-color: #101828;
+            color: #fff;
+            font-family: Arial, sans-serif;
+            padding: 40px 20px 20px;
+        }
+
+        .footer-top {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 30px;
+            border-bottom: 1px solid #2e3b4e;
+            padding-bottom: 30px;
+        }
+
+        .footer-logo-contact {
+            flex: 1 1 250px;
+        }
+
+        .footer-logo {
+            width: 120px;
+            margin-bottom: 10px;
+        }
+
+        .footer-links {
+            display: flex;
+            flex: 2 1 500px;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .footer-links div h4 {
+            font-size: 16px;
+            margin-bottom: 10px;
+            color: #fff;
+        }
+
+        .footer-links ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .footer-links li {
+            font-size: 14px;
+            margin-bottom: 6px;
+            color: #ccc;
+        }
+
+        .footer-badges {
+            flex: 1 1 250px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .footer-badges img {
+            width: 80px;
+            margin: 5px;
+        }
+
+        .small-note {
+            font-size: 12px;
+            color: #aaa;
+            text-align: center;
+            margin-top: 10px;
+        }
+
+        .footer-bottom {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            font-size: 13px;
+            color: #ccc;
+            margin-top: 20px;
+        }
+
+        .footer-bottom-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            list-style: none;
+            padding: 0;
+            margin-top: 10px;
+        }
+
+        .footer-bottom-links a {
+            color: #ccc;
+            text-decoration: none;
+        }
+
+        .footer-bottom-links a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Hero Section -->
+    <div class="hero1">
+        <div class="hero-text">
+            <h1>Digital Transformation</h1>
+            <p>As technology continues to evolve at an unprecedented rate, businesses are increasingly recognizing the
+                importance of embracing digital transformation to stay relevant and competitive in today’s market.</p>
+            <button
+                style="background-color: #0d9ee4; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer;"
+                onclick="window.location.href='contant.html'">
+                Talk to us now!
+            </button>
+
+
+        </div>
+        <img src="digital.jpg" alt="Digital Transformation">
+    </div>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <a href="index.html">Home</a> › <span>Digital Transformation</span>
+    </div>
+
+    <!-- Content -->
+    <div class="content">
+        <p>We understand that every business is unique, with its own set of challenges, goals, and priorities. That’s
+            why we take a tailored and strategic approach to digital transformation, working closely with our clients to
+            develop customized solutions that meet their specific needs and drive results.</p>
+
+        <p>Digital transformation is no longer a choice but a necessity for businesses that want to remain competitive
+            and relevant in today’s fast-paced and rapidly changing market. Whether you are a small business or a large
+            corporation, we have the expertise and experience to help you navigate the digital landscape and pave the
+            way for a successful future.</p>
+
+        <!-- Example Sub-Service -->
+        <div class="service-box">
+            <div class="service-icon">💻</div>
+            <div>
+                <h3>Software Development</h3>
+                <p>Our passion is to deliver software that helps you succeed. Combining over 24 years of experience in
+                    IT and innovation, we design and build scalable solutions tailored to your business goals.</p>
+                <button onclick="toggleText()"
+                    style="background-color:#000000;color:white;padding:10px 20px;border:none;border-radius:5px;cursor:pointer;">
+                    Read More
+                </button>
+            </div>
+
+
+        </div>
+
+        <div class="service-box">
+            <div class="service-icon">🛒</div>
+            <div>
+                <h3>eCommerce Solutions</h3>
+                <p>Shopping Cart / Payment Processing: This includes providing a secure checkout process, allowing
+                    customers to use major payment methods such as credit cards, PayPal, and others, along with the
+                    ability to manage inventory and orders.</p>
+                <button onclick="toggleEcommerceDetails()"
+                    style="background-color:#000000;color:white;padding:10px 20px;border:none;border-radius:5px;cursor:pointer;">
+                    Read More
+                </button>
+            </div>
+        </div>
+
+        <div id="ecommerce-details" style="display:none; margin-top:20px;">
+            <div class="container">
+                <div class="info-card">
+                    <h2>ECOMMERCE STRATEGY</h2>
+                    <p>We design and develop robust eCommerce platforms with smooth navigation, secure payment
+                        integration, and responsive design to maximize conversions.</p>
+                    <p>Our solutions are tailored to enhance customer experience and simplify management for businesses.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hidden details section click read more page -->
+        <div id="details-section" style="display:none; margin-top:20px;">
+            <div class="container">
+                <div class="info-card">
+                    <h2>STRATEGIC PARTNERS</h2>
+                    <p>We work to improve the customer experience by providing access to the latest technologies and
+                        trends. Our
+                        strategic partnerships allow us to stay ahead of the competition, enabling us to offer a more
+                        comprehensive range of offerings to our clients.</p>
+                    <p>Through our collaboration with partners, we are able to meet the needs of clients more quickly
+                        and
+                        effectively.</p>
+                </div>
+
+                <div class="logos">
+                    <img src="salesforce.jpg" alt="Salesforce" />
+                    <img src="gen.jpg" alt="Salesforce" />
+
+
+
+                </div>
+            </div>
+        </div>
+
+
+
+    </div>
+
+    <section class="aress-difference">
+        <h2><span class="blue-text">ARESS DIFFERENCE</span></h2>
+        <div class="divider"></div>
+        <p class="aress-subtext">
+            We focus on the client’s needs and on fulfilling our commitments. Our customer-focused mindset and
+            value-added approach really set us apart.
+        </p>
+        <div class="difference-cards">
+            <div class="card">
+                <img src="sett.jpg" alt="Establishment Icon">
+                <h3>1999</h3>
+                <p>Establishment Year</p>
+            </div>
+            <div class="card">
+                <img src="proje.jpg" alt="Projects Icon">
+                <h3>1500</h3>
+                <p>Projects Completed</p>
+            </div>
+            <div class="card">
+                <img src="tech.jpg" alt="Staff Icon">
+                <h3>800+</h3>
+                <p>Technical Staff</p>
+            </div>
+            <div class="card">
+                <img src="map.jpg" alt="Locations Icon">
+                <h3>Locations</h3>
+                <p>INDIA, USA, UK</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- constant page-->
+    <div class="contact-container">
+        <h2>Contact Us</h2>
+        <p>Please complete the form below, and our representative will get in touch with you.</p>
+
+        <form class="contact-form">
+            <div class="row">
+                <input type="text" placeholder="Name*" required>
+                <input type="email" placeholder="Email*" required>
+                <textarea placeholder="Message*" rows="5" required></textarea>
+            </div>
+
+            <div class="row">
+                <input type="text" placeholder="Country code*" required>
+                <input type="tel" placeholder="Phone number*" required>
+            </div>
+
+            <div class="row">
+                <input type="text" placeholder="Company*" required>
+                <input type="text" placeholder="Designation">
+            </div>
+
+            <div class="row file-upload">
+                <input type="file" id="file" hidden>
+                <label for="file" class="file-label">Choose File</label>
+                <span class="file-name">No file chosen</span>
+            </div>
+            <p class="file-note">
+                Please upload file with extension: jpeg, jpg, png, pdf, doc, docx, ppt, pptx, xls, xlsx, zip.<br>
+                The uploaded file size should not exceed 2MB.
+            </p>
+            <div class="form-row-full terms">
+                <input type="checkbox" required />
+                By clicking on this you agree to our <a href="#">Terms and Conditions</a> and you have read our <a
+                    href="#">Privacy Policy</a>.
+            </div>
+
+
+            <div class="row submit-btn">
+                <button type="submit">SUBMIT</button>
+            </div>
+        </form>
+    </div>
+
+
+    <!-- footer -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-logo-contact">
+                <img src="componylogo.jpg" alt="aress logo" class="footer-logo" />
+                <p><strong>Email:</strong> nikhil915894@gmail.com</p>
+                <p><strong>US:</strong> 9158946646 🇺🇸</p>
+                <p><strong>UK:</strong> 9130090358</p>
+                <p><strong>India:</strong> +91 253 6630701, +91 20 6741 2206 🇮🇳</p>
+            </div>
+
+            <div class="footer-links">
+                <div>
+                    <h4>SERVICES</h4>
+                    <ul>
+                        <li>Digital Transformation</li>
+                        <li>GenAI & Data Engineering</li>
+                        <li>24x7 Technical Support</li>
+                        <li>Cyber Security</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>PLATFORMS</h4>
+                    <ul>
+                        <li>Salesforce</li>
+                        <li>ServiceNow</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>SUCCESS STORIES</h4>
+                    <ul>
+                        <li>Case studies</li>
+                        <li>Testimonials</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>COMPANY</h4>
+                    <ul>
+                        <li>About Us</li>
+                        <li>Our Team</li>
+                        <li>Career</li>
+                        <li>Contact Us</li>
+                        <li>Newsletter Archive</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-badges">
+                <img src="cirtficate.jpg" alt="ISO Certified">
+
+                <img src="cirtficateimg.jpg" alt="Top Mobile App">
+                <p class="small-note">Officially featured as a leading mobile app developer in India</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 Software & Education Technologies (P) Ltd. All rights reserved.</p>
+            <ul class="footer-bottom-links">
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms of Services</a></li>
+                <li><a href="#">Sitemap</a></li>
+                <li><a href="#">Career</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <!-- used to toggle buttn show or -->
+    <script>
+        function toggleText() {
+            var content = document.getElementById("details-section"); // fixed ID
+            if (content.style.display === "none" || content.style.display === "") {
+                content.style.display = "block";
+            } else {
+                content.style.display = "none";
+            }
+        }
+
+
+        // anotehr card
+        function toggleEcommerceDetails() {
+            var content = document.getElementById("ecommerce-details");
+            content.style.display = (content.style.display === "none") ? "block" : "none";
+        }
+    </script>
+
+
+</body>
+
+</html>

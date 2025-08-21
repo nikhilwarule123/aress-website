@@ -4,12 +4,12 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Aress Clone with Slider</title>
+    <title>Aress Website</title>
     <link rel="stylesheet" href="styles.css" />
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
 
     <style>
-        /* ================= Fourth Page: Our Services =================== */
+        /*  Fourth Page */
 
         .our-services {
             padding: 60px 20px;
@@ -513,7 +513,7 @@
         .row input,
         .row textarea {
             flex: 1;
-            min-width: 240px;
+            min-width: 448px;
             padding: 12px;
             font-size: 15px;
             border: 1px solid #ccc;
@@ -704,9 +704,7 @@
     <header class="top-bar">
         <div class="top-contact">
             <span>📧 info@aress.com</span>
-            <!-- <span>🇮🇳 +91 253 6630710</span>
-            <span>🇺🇸 781.258.1274</span>
-            <span>🇬🇧 +44 (0) 7446 87 37 97</span> -->
+
         </div>
     </header>
 
@@ -714,18 +712,22 @@
     <nav class="navbar">
         <div class="logo">aress</div>
         <ul class="nav-links">
-            <li>Home</li>
-            <li>Services</li>
-            <li>Platforms</li>
-            <li>Success Stories</li>
-            <li>Company</li>
-            <li>Career</li>
-            <li>Blog</li>
-            <li><button class="contact-btn">Contact Us</button></li>
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="service.html">Service</a></li>
+            <!-- <li><a href="platfrom.html">Platforms</a></li> -->
+            <li><a href="success.html">Success Stories</a></li>
+            <li><a href="company.html">Company</a></li>
+            <!-- <li><a href="career.html">Career</a></li> -->
+            <!-- <li><a href="blog.html">Blog</a></li> -->
+            <li><a href="contant.html" class="contact-btn">Contact Us</a></li>
         </ul>
     </nav>
 
+
+
+
     <!-- Hero Section -->
+    <!-- section means semantic tag  -->
     <section class="hero" id="hero">
         <div class="hero-content">
             <h1>Empowering Growth</h1>
@@ -1058,12 +1060,11 @@
                 Please upload file with extension: jpeg, jpg, png, pdf, doc, docx, ppt, pptx, xls, xlsx, zip.<br>
                 The uploaded file size should not exceed 2MB.
             </p>
-            <div class="row">
-                <label class="checkbox-container">
-                    <input type="checkbox" required>
-                    <span>By clicking on this you agree to our <a href="#">Terms and Conditions</a> and you have read
-                        our <a href="#">Privacy Policy</a>.</span>
-                </label>
+
+            <div class="form-row-full terms">
+                <input type="checkbox" required />
+                By clicking on this you agree to our <a href="#">Terms and Conditions</a> and you have read our <a
+                    href="#">Privacy Policy</a>.
             </div>
 
 
@@ -1141,6 +1142,9 @@
             </ul>
         </div>
     </footer>
+
+
+
 
 </body>
 

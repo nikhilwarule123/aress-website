@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Aress - Services</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            background: #fff;
+            padding: 10px 20px;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: black;
+        }
+
+        .services-section {
+            padding: 50px;
+            background: #f9f9f9;
+        }
+
+        .services-grid {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .service-card {
+            background: #333;
+            color: white;
+            width: 220px;
+            border-radius: 8px;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        .service-card img {
+            width: 100%;
+            height: 120px;
+            object-fit: cover;
+        }
+
+
+        /* used to image under the name */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+
+            /* image size set */
+            margin-left: 10px;
+            padding-right: 300px;
+
+        }
+
+        .service-card {
+            position: relative;
+            overflow: hidden;
+            border-radius: 6px;
+        }
+
+        .service-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .service-card h3 {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: white;
+            background: rgba(0, 0, 0, 0.5);
+            padding: 8px 15px;
+            border-radius: 4px;
+            font-size: 18px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar (link back to home and mark Services active) -->
+
+
+    <!-- Services section (full page) -->
+    <section class="services-section">
+        <div class="container">
+            <h2>Services</h2>
+            <p>You can rely on us as your Professional, Reliable and Long Term Technology Partner.</p>
+
+            <div class="services-grid">
+                <a href="digital-transformation.html" class="service-card">
+                    <img src="gen.jpg" alt="Digital Transformation">
+                    <h3>Digital Transformation</h3>
+                </a>
+                <!-- 
+                <a href="genai.html" class="service-card">
+                    <img src="servicebuild.jpg" alt="GenAI & Data Engineering">
+                    <h3>GenAI & Data Engineering</h3>
+                </a> -->
+
+                <!-- <a href="support.html" class="service-card">
+                    <img src="supprt.jpg" alt="24x7 Technical Support">
+                    <h3>24x7 Technical Support</h3>
+                </a>
+
+                <a href="cyber-security.html" class="service-card">
+                    <img src="cyber.jpg" alt="Cyber Security">
+                    <h3>Cyber Security</h3>
+                </a> -->
+            </div>
+        </div>
+    </section>
+
+</body>
+
+</html>

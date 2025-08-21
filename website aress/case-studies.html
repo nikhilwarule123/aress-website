@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Case Studies</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #fff;
+        }
+
+        /* Banner Section */
+        .banner {
+            background: #1f1f1f;
+            color: #fff;
+            padding: 40px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .banner-text {
+            max-width: 50%;
+        }
+
+        .banner h1 {
+            font-size: 2rem;
+            font-weight: bold;
+            margin: 0;
+        }
+
+        .banner h1 span {
+            border-left: 4px solid #00a3e0;
+            padding-left: 8px;
+        }
+
+        .cta-btn {
+            background: #00a3e0;
+            color: #fff;
+            border: none;
+            padding: 10px 18px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+            margin-top: 15px;
+        }
+
+        .banner-img img {
+            max-width: 350px;
+            height: auto;
+        }
+
+        /* Breadcrumb */
+        .breadcrumb {
+            background: #f5f5f5;
+            padding: 10px 10%;
+            font-size: 14px;
+        }
+
+        .breadcrumb a {
+            color: #007bff;
+            text-decoration: none;
+        }
+
+        .breadcrumb span {
+            color: #555;
+        }
+
+        /* Intro Text */
+        .intro {
+            padding: 20px 10%;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        /* Card Section */
+        .cards {
+            display: flex;
+            gap: 20px;
+            padding: 20px 10%;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            flex: 1;
+            background: #1f1f1f;
+            color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            min-width: 280px;
+        }
+
+        .card h3 {
+            margin: 0;
+            font-size: 1.2rem;
+        }
+
+        .highlight {
+            color: #00a3e0;
+        }
+
+        /* 8th page STRATEGIC  */
+        body {
+            margin: 0;
+            padding: 40px;
+            background-color: #f4f4f4;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            justify-content: center;
+            align-items: flex-start;
+        }
+
+        .info-card {
+            background-color: #222;
+            color: #fff;
+            padding: 30px 25px;
+            border-radius: 16px;
+            max-width: 400px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+        }
+
+        .info-card h2 {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .info-card h2::after {
+            content: '';
+            display: block;
+            width: 40px;
+            height: 2px;
+            background-color: #00aaff;
+            margin-top: 6px;
+        }
+
+        .info-card p {
+            font-size: 14px;
+            line-height: 1.6;
+            margin-bottom: 10px;
+        }
+
+        .logos {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+            gap: 20px;
+            max-width: 700px;
+        }
+
+        .logos img {
+            width: 100%;
+            max-width: 120px;
+            height: auto;
+            display: block;
+            object-fit: contain;
+            background-color: white;
+            padding: 10px;
+            border-radius: 8px;
+            box-shadow: 0 0 4px rgba(0, 0, 0, 0.1);
+        }
+
+        @media screen and (max-width: 768px) {
+            .container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .info-card {
+                max-width: 90%;
+            }
+
+            .logos {
+                justify-items: center;
+            }
+        }
+
+        /* nine page */
+        * {
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            margin: 0;
+            background: #f1f1f1;
+            padding: 40px;
+        }
+
+        .contact-container {
+            background: white;
+            padding: 40px;
+            max-width: 1000px;
+            margin: auto;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+            border-radius: 12px;
+        }
+
+        .contact-container h2 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .contact-container p {
+            color: #444;
+            font-size: 15px;
+            margin-bottom: 20px;
+        }
+
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .row input,
+        .row textarea {
+            flex: 1;
+            min-width: 448px;
+            padding: 12px;
+            font-size: 15px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
+        textarea {
+            resize: vertical;
+        }
+
+        .file-upload {
+            align-items: center;
+        }
+
+        .file-label {
+            background: #e0e0e0;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .file-name {
+            margin-left: 10px;
+            color: #555;
+            font-size: 14px;
+        }
+
+        .file-note {
+            font-size: 13px;
+            color: #444;
+        }
+
+        .checkbox-container {
+            display: flex;
+            align-items: flex-start;
+            font-size: 14px;
+            gap: 8px;
+            margin-left: -100px;
+        }
+
+        .checkbox-container input {
+            margin-top: 2px;
+
+        }
+
+        /* text margin left */
+
+        .checkbox-container span {
+            line-height: 1.4;
+            margin-left: -120px;
+        }
+
+        .captcha {
+            margin-top: 10px;
+        }
+
+        .fake-captcha {
+            background: #eee;
+            padding: 20px;
+            border-radius: 6px;
+            text-align: center;
+            color: #555;
+            border: 1px solid #ccc;
+        }
+
+        .submit-btn {
+            text-align: center;
+        }
+
+        .submit-btn button {
+            background: #009de0;
+            color: white;
+            font-weight: bold;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background 0.3s ease;
+        }
+
+        .submit-btn button:hover {
+            background: #007bb5;
+        }
+
+        /* page 10 */
+        .footer {
+            background-color: #101828;
+            color: #fff;
+            font-family: Arial, sans-serif;
+            padding: 40px 20px 20px;
+        }
+
+        .footer-top {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 30px;
+            border-bottom: 1px solid #2e3b4e;
+            padding-bottom: 30px;
+        }
+
+        .footer-logo-contact {
+            flex: 1 1 250px;
+        }
+
+        .footer-logo {
+            width: 120px;
+            margin-bottom: 10px;
+        }
+
+        .footer-links {
+            display: flex;
+            flex: 2 1 500px;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .footer-links div h4 {
+            font-size: 16px;
+            margin-bottom: 10px;
+            color: #fff;
+        }
+
+        .footer-links ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .footer-links li {
+            font-size: 14px;
+            margin-bottom: 6px;
+            color: #ccc;
+        }
+
+        .footer-badges {
+            flex: 1 1 250px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .footer-badges img {
+            width: 80px;
+            margin: 5px;
+        }
+
+        .small-note {
+            font-size: 12px;
+            color: #aaa;
+            text-align: center;
+            margin-top: 10px;
+        }
+
+        .footer-bottom {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            font-size: 13px;
+            color: #ccc;
+            margin-top: 20px;
+        }
+
+        .footer-bottom-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            list-style: none;
+            padding: 0;
+            margin-top: 10px;
+        }
+
+        .footer-bottom-links a {
+            color: #ccc;
+            text-decoration: none;
+        }
+
+        .footer-bottom-links a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Banner -->
+    <div class="banner">
+        <div class="banner-text">
+            <h1><span>Case Studies</span></h1>
+            <br>
+            <button
+                style="background-color: #0d9ee4; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer;"
+                onclick="window.location.href='contant.html'">
+                Talk to us now!
+            </button>
+        </div>
+        <div class="banner-img">
+            <img src="supprt.jpg" alt="Case Study Image">
+        </div>
+    </div>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <a href="index.html">Home</a> › <span>Case Studies</span>
+    </div>
+
+    <!-- Intro Text -->
+    <div class="intro">
+        <p>At Aress we are committed to aiding our clients in unlocking the full potential of their businesses. Drawing
+            upon decades of expertise, we create cutting-edge IT solutions and services to help them address complex
+            challenges in a more sustainable manner.</p>
+
+        <p>Read through these success stories to discover how Aress plays a vital role in delivering customized
+            solutions and best-in-class technology, enabling companies to attain superior results.</p>
+    </div>
+
+    <!-- Cards -->
+    <div class="cards">
+        <div class="card">
+            <h3>Read about the <span class="highlight">successes of our clients.</span></h3>
+        </div>
+        <div class="card" style="background: #fff; color: #000; border: 1px solid #ddd;">
+            <h3>📄 Digital Transformation Services Studies</h3>
+        </div>
+    </div>
+
+
+    <!-- STRATEGIC  page -->
+    <div class="container">
+        <div class="info-card">
+            <h2>STRATEGIC PARTNERS</h2>
+            <p>We work to improve the customer experience by providing access to the latest technologies and trends. Our
+                strategic partnerships allow us to stay ahead of the competition, enabling us to offer a more
+                comprehensive range of offerings to our clients.</p>
+            <p>Through our collaboration with partners, we are able to meet the needs of clients more quickly and
+                effectively.</p>
+        </div>
+
+        <div class="logos">
+            <img src="salesforce.jpg" alt="Salesforce" />
+
+
+
+            <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg"
+                alt="Microsoft Solutions Partner">
+            <img src="salesforce.jpg" alt="Salesforce" />
+            <img src="microsofts.jpg" alt="Microsoft Gold">
+            <img src="microsoft.jpg" alt="Microsoft" />
+            <img src="microsofts.jpg" alt="Microsoft Gold">
+        </div>
+    </div>
+    <br><br>
+    <!-- nine page -->
+    <div class="contact-container">
+        <h2>Contact Us</h2>
+        <p>Please complete the form below, and our representative will get in touch with you.</p>
+
+        <form class="contact-form">
+            <div class="row">
+                <input type="text" placeholder="Name*" required>
+                <input type="email" placeholder="Email*" required>
+                <textarea placeholder="Message*" rows="5" required></textarea>
+            </div>
+
+            <div class="row">
+                <input type="text" placeholder="Country code*" required>
+                <input type="tel" placeholder="Phone number*" required>
+            </div>
+
+            <div class="row">
+                <input type="text" placeholder="Company*" required>
+                <input type="text" placeholder="Designation">
+            </div>
+
+            <div class="row file-upload">
+                <input type="file" id="file" hidden>
+                <label for="file" class="file-label">Choose File</label>
+                <span class="file-name">No file chosen</span>
+            </div>
+            <p class="file-note">
+                Please upload file with extension: jpeg, jpg, png, pdf, doc, docx, ppt, pptx, xls, xlsx, zip.<br>
+                The uploaded file size should not exceed 2MB.
+            </p>
+            <div class="form-row-full terms">
+                <input type="checkbox" required />
+                By clicking on this you agree to our <a href="#">Terms and Conditions</a> and you have read our <a
+                    href="#">Privacy Policy</a>.
+            </div>
+
+
+
+
+            <div class="row submit-btn">
+                <button type="submit">SUBMIT</button>
+            </div>
+        </form>
+    </div>
+    <script src="script.js"></script>
+
+
+    <!-- page 10  -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-logo-contact">
+                <img src="componylogo.jpg" alt="aress logo" class="footer-logo" />
+                <p><strong>Email:</strong> nikhil915894@gmail.com</p>
+                <p><strong>US:</strong> 9158946646 🇺🇸</p>
+                <p><strong>UK:</strong> 9130090358</p>
+                <p><strong>India:</strong> +91 253 6630701, +91 20 6741 2206 🇮🇳</p>
+            </div>
+
+            <div class="footer-links">
+                <div>
+                    <h4>SERVICES</h4>
+                    <ul>
+                        <li>Digital Transformation</li>
+                        <li>GenAI & Data Engineering</li>
+                        <li>24x7 Technical Support</li>
+                        <li>Cyber Security</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>PLATFORMS</h4>
+                    <ul>
+                        <li>Salesforce</li>
+                        <li>ServiceNow</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>SUCCESS STORIES</h4>
+                    <ul>
+                        <li>Case studies</li>
+                        <li>Testimonials</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>COMPANY</h4>
+                    <ul>
+                        <li>About Us</li>
+                        <li>Our Team</li>
+                        <li>Career</li>
+                        <li>Contact Us</li>
+                        <li>Newsletter Archive</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-badges">
+                <img src="cirtficate.jpg" alt="ISO Certified">
+
+                <img src="cirtficateimg.jpg" alt="Top Mobile App">
+                <p class="small-note">Officially featured as a leading mobile app developer in India</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 Software & Education Technologies (P) Ltd. All rights reserved.</p>
+            <ul class="footer-bottom-links">
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms of Services</a></li>
+                <li><a href="#">Sitemap</a></li>
+                <li><a href="#">Career</a></li>
+            </ul>
+        </div>
+    </footer>
+
+
+</body>
+
+</html>

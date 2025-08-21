@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: #333;
+        }
+
+        .top-banner {
+            display: flex;
+            align-items: center;
+            background: #0066a1;
+            color: white;
+            border-radius: 8px;
+            padding: 10px 20px;
+            max-width: 650px;
+            margin: 20px auto;
+        }
+
+        .watch-btn {
+            background: #f8b400;
+            color: black;
+            font-weight: bold;
+            border-radius: 25px;
+            padding: 8px 15px;
+            margin-right: 15px;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+
+        .content-section {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .card {
+            background: #e6f4fc;
+            border-radius: 12px;
+            padding: 20px;
+            max-width: 550px;
+            position: relative;
+        }
+
+        .card h3 {
+            position: absolute;
+            top: -15px;
+            background: white;
+            padding: 5px 15px;
+            border-radius: 8px;
+            border-left: 4px solid #00aaff;
+            font-weight: bold;
+        }
+
+        .card ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .card ul li {
+            padding-left: 25px;
+            position: relative;
+            margin-bottom: 10px;
+        }
+
+        .card ul li::before {
+            content: "✔";
+            position: absolute;
+            left: 0;
+            color: #00aaff;
+            font-weight: bold;
+        }
+
+        /* value */
+        .section-title {
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .section-title h2 {
+            color: #00a0e3;
+            font-size: 18px;
+            letter-spacing: 2px;
+        }
+
+        .section-title h3 {
+            font-size: 24px;
+            font-weight: bold;
+            margin-top: 5px;
+        }
+
+        .values-container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .value-card {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            flex-wrap: wrap;
+        }
+
+        .section-title h2 {
+            color: #00a0e3;
+            font-size: 18px;
+            letter-spacing: 2px;
+            display: inline-block;
+            border-bottom: 2px solid #00a0e3;
+            /* underline */
+            padding-bottom: 5px;
+            /* space between text and line */
+        }
+
+
+        .value-content {
+            flex: 1;
+            padding: 10px;
+        }
+
+        .value-content h4 {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .value-content p {
+            font-size: 14px;
+            color: #444;
+            line-height: 1.6;
+        }
+
+        .value-icon {
+            flex-shrink: 0;
+            padding: 10px;
+        }
+
+        .value-icon img {
+            width: 50px;
+            height: 50px;
+        }
+
+        /* Reverse layout for middle card */
+        .reverse {
+            flex-direction: row-reverse;
+        }
+
+        /* Header section */
+        .about-header {
+            background: #1e1e1e;
+            color: white;
+            padding: 50px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: relative;
+        }
+
+        .about-header h1 {
+            font-size: 36px;
+            margin: 0;
+        }
+
+        .cta-btn {
+            display: inline-block;
+            background: #009fe3;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 4px;
+            text-decoration: none;
+            margin-top: 15px;
+        }
+
+        .header-images {
+            position: relative;
+        }
+
+        .header-images img {
+            border: 3px solid white;
+            border-radius: 4px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .header-images img:first-child {
+            width: 300px;
+        }
+
+        .header-images img:last-child {
+            width: 250px;
+            position: absolute;
+            bottom: -30px;
+            right: -80px;
+        }
+
+        /* Breadcrumb */
+        .breadcrumb {
+            padding: 15px 10%;
+            font-size: 14px;
+        }
+
+        .breadcrumb a {
+            color: #009fe3;
+            text-decoration: none;
+        }
+
+        /* Main content */
+        .about-content {
+            display: flex;
+            gap: 40px;
+            padding: 40px 10%;
+        }
+
+        .about-text {
+            flex: 2;
+            line-height: 1.6;
+        }
+
+        .highlight-box {
+            background: #2c3e50;
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        .highlight-box strong {
+            color: #f5b041;
+            font-style: italic;
+        }
+
+        .about-image {
+            flex: 1;
+        }
+
+        .about-image img {
+            width: 100%;
+            border-radius: 8px;
+        }
+
+
+        /* 8th page STRATEGIC  */
+        body {
+            margin: 0;
+            padding: 40px;
+            background-color: #f4f4f4;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            justify-content: center;
+            align-items: flex-start;
+        }
+
+        .info-card {
+            background-color: #222;
+            color: #fff;
+            padding: 30px 25px;
+            border-radius: 16px;
+            max-width: 400px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+        }
+
+        .info-card h2 {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .info-card h2::after {
+            content: '';
+            display: block;
+            width: 40px;
+            height: 2px;
+            background-color: #00aaff;
+            margin-top: 6px;
+        }
+
+        .info-card p {
+            font-size: 14px;
+            line-height: 1.6;
+            margin-bottom: 10px;
+        }
+
+        .logos {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+            gap: 20px;
+            max-width: 700px;
+        }
+
+        .logos img {
+            width: 100%;
+            max-width: 120px;
+            height: auto;
+            display: block;
+            object-fit: contain;
+            background-color: white;
+            padding: 10px;
+            border-radius: 8px;
+            box-shadow: 0 0 4px rgba(0, 0, 0, 0.1);
+        }
+
+        @media screen and (max-width: 768px) {
+            .container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .info-card {
+                max-width: 90%;
+            }
+
+            .logos {
+                justify-items: center;
+            }
+        }
+
+        /* nine page */
+        * {
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            margin: 0;
+            background: #f1f1f1;
+            padding: 40px;
+        }
+
+        .contact-container {
+            background: white;
+            padding: 40px;
+            max-width: 1000px;
+            margin: auto;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+            border-radius: 12px;
+        }
+
+        .contact-container h2 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .contact-container p {
+            color: #444;
+            font-size: 15px;
+            margin-bottom: 20px;
+        }
+
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .row input,
+        .row textarea {
+            flex: 1;
+            min-width: 448px;
+            padding: 12px;
+            font-size: 15px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
+        textarea {
+            resize: vertical;
+        }
+
+        .file-upload {
+            align-items: center;
+        }
+
+        .file-label {
+            background: #e0e0e0;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .file-name {
+            margin-left: 10px;
+            color: #555;
+            font-size: 14px;
+        }
+
+        .file-note {
+            font-size: 13px;
+            color: #444;
+        }
+
+        .checkbox-container {
+            display: flex;
+            align-items: flex-start;
+            font-size: 14px;
+            gap: 8px;
+            margin-left: -100px;
+        }
+
+        .checkbox-container input {
+            margin-top: 2px;
+
+        }
+
+        /* text margin left */
+
+        .checkbox-container span {
+            line-height: 1.4;
+            margin-left: -120px;
+        }
+
+        .captcha {
+            margin-top: 10px;
+        }
+
+        .fake-captcha {
+            background: #eee;
+            padding: 20px;
+            border-radius: 6px;
+            text-align: center;
+            color: #555;
+            border: 1px solid #ccc;
+        }
+
+        .submit-btn {
+            text-align: center;
+        }
+
+        .submit-btn button {
+            background: #009de0;
+            color: white;
+            font-weight: bold;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background 0.3s ease;
+        }
+
+        .submit-btn button:hover {
+            background: #007bb5;
+        }
+
+        /* page 10 */
+        .footer {
+            background-color: #101828;
+            color: #fff;
+            font-family: Arial, sans-serif;
+            padding: 40px 20px 20px;
+        }
+
+        .footer-top {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 30px;
+            border-bottom: 1px solid #2e3b4e;
+            padding-bottom: 30px;
+        }
+
+        .footer-logo-contact {
+            flex: 1 1 250px;
+        }
+
+        .footer-logo {
+            width: 120px;
+            margin-bottom: 10px;
+        }
+
+        .footer-links {
+            display: flex;
+            flex: 2 1 500px;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .footer-links div h4 {
+            font-size: 16px;
+            margin-bottom: 10px;
+            color: #fff;
+        }
+
+        .footer-links ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .footer-links li {
+            font-size: 14px;
+            margin-bottom: 6px;
+            color: #ccc;
+        }
+
+        .footer-badges {
+            flex: 1 1 250px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .footer-badges img {
+            width: 80px;
+            margin: 5px;
+        }
+
+        .small-note {
+            font-size: 12px;
+            color: #aaa;
+            text-align: center;
+            margin-top: 10px;
+        }
+
+        .footer-bottom {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            font-size: 13px;
+            color: #ccc;
+            margin-top: 20px;
+        }
+
+        .footer-bottom-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            list-style: none;
+            padding: 0;
+            margin-top: 10px;
+        }
+
+        .footer-bottom-links a {
+            color: #ccc;
+            text-decoration: none;
+        }
+
+        .footer-bottom-links a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <section class="about-header">
+        <div>
+            <h1>| About Us</h1>
+            <a href="contant.html" class="cta-btn">Talk to us now!</a>
+        </div>
+        <div class="header-images">
+            <img src="company.jpg" alt="Meeting Room">
+            <img src="companys.jpg" alt="Workspace">
+        </div>
+    </section>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <a href="index.html">Home</a> › About Us
+    </div>
+
+    <!-- Content -->
+    <section class="about-content">
+        <div class="about-text">
+            <p>We are a diverse team of approximately 800+ individuals. Our collective happiness is crucial because,
+                without content and motivated team members, providing you with exceptional service becomes challenging.
+                Our ultimate goal is to ensure your complete satisfaction with any work you entrust to us.</p>
+
+            <p>With a proven track record and a wealth of experience, we possess all the necessary credentials to excel
+                in our field. Customer references are readily available, and their praise, though sometimes
+                overwhelming, inspires us to continuously improve. Transparency is a cornerstone of our communication—
+                if there’s ever a situation where we may not have all the answers, you can trust us to be forthright
+                with you.</p>
+
+            <div class="highlight-box">
+                <strong>Our adaptability and collaborative approach make us easy to work with, and we maintain a
+                    Western presence for convenient communication whenever needed.</strong>
+                <br><br>
+                Offering a broad spectrum of services, we are flexible in tailoring our offerings to meet your specific
+                needs. Moreover, our cost-effectiveness ensures that you receive outstanding value for the services we
+                provide.
+            </div>
+        </div>
+        <div class="about-image">
+            <img src="companys.jpg" alt="Team Photo">
+        </div>
+    </section>
+
+
+
+    <!-- Top Banner -->
+    <div class="top-banner">
+        <a href="https://youtu.be/80YB3gJe1pc?si=uI6QDHhrbb7wJt-p" target="_blank" class="watch-btn">
+            WATCH VIDEO ▶
+        </a>
+        <div>Watch our tour video to explore our dynamic workspace and see how we turn ideas into reality.</div>
+    </div>
+
+
+    <!-- Vision & Mission -->
+    <div class="content-section">
+        <div class="card">
+            <h3>Vision</h3>
+            <br>
+            <ul>
+                <li>Aress is a widely admired company which prides itself in being innovative.</li>
+                <li>We are a company of happy and confident people who take great pride in delivering customer delight.
+                </li>
+                <li>We are socially responsible and positively impact the local communities wherever we operate.</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Mission Statement</h3>
+            <br>
+            <p>Build a robust and agile IT services business through creating value for our customers, employees and
+                communities where we operate.</p>
+            <p>We will creatively engage customers and provide high value solutions by being insightful, process driven
+                and transparent. Integrity will pervade in everything we do.</p>
+        </div>
+    </div>
+    <br><br>
+
+    <!-- value -->
+    <div class="section-title">
+        <h2>VALUES</h2>
+        <div class="divider"></div>
+
+        <h3>Our values define our identity.</h3>
+    </div>
+
+    <div class="values-container">
+        <!-- Card 1 -->
+        <div class="value-card">
+            <div class="value-icon">
+                <img src="https://img.icons8.com/ios/50/00a0e3/handshake.png" alt="Handshake Icon">
+            </div>
+            <div class="value-content">
+                <h4>Diligent and Committed</h4>
+                <p>We are a diligent and committed group, committed to continuously improving ourselves in every aspect
+                    of our lives—be it at work, at home, or in the communities we inhabit.</p>
+            </div>
+        </div>
+
+        <!-- Card 2 (reversed) -->
+        <div class="value-card reverse">
+            <div class="value-icon">
+                <img src="https://img.icons8.com/ios/50/00a0e3/conference.png" alt="Collaboration Icon">
+            </div>
+            <div class="value-content">
+                <h4>Collaboration</h4>
+                <p>Our firm belief in collaboration drives us to pursue the best outcomes for our customers. We
+                    recognize that our success is intricately linked with the success of our customers; there is no
+                    alternative perspective on this matter.</p>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="value-card">
+            <div class="value-icon">
+                <img src="https://img.icons8.com/ios/50/00a0e3/idea.png" alt="Idea Icon">
+            </div>
+            <div class="value-content">
+                <h4>Continuous Learning and Evolution</h4>
+                <p>Embracing the philosophy of continuous learning and evolution, we adhere to Alvin Toffler's wisdom:
+                    "The illiterate of the 21st century will not be those who cannot read and write, but those who
+                    cannot learn, unlearn, and relearn." This principle guides our sustained success over time.</p>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- STRATEGIC  page -->
+    <div class="container">
+        <div class="info-card">
+            <h2>STRATEGIC PARTNERS</h2>
+            <p>We work to improve the customer experience by providing access to the latest technologies and trends. Our
+                strategic partnerships allow us to stay ahead of the competition, enabling us to offer a more
+                comprehensive range of offerings to our clients.</p>
+            <p>Through our collaboration with partners, we are able to meet the needs of clients more quickly and
+                effectively.</p>
+        </div>
+
+        <div class="logos">
+            <img src="salesforce.jpg" alt="Salesforce" />
+
+
+
+            <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg"
+                alt="Microsoft Solutions Partner">
+            <img src="salesforce.jpg" alt="Salesforce" />
+            <img src="microsofts.jpg" alt="Microsoft Gold">
+            <img src="microsoft.jpg" alt="Microsoft" />
+            <img src="microsofts.jpg" alt="Microsoft Gold">
+        </div>
+    </div>
+    <br><br>
+    <!-- nine page -->
+    <div class="contact-container">
+        <h2>Contact Us</h2>
+        <p>Please complete the form below, and our representative will get in touch with you.</p>
+
+        <form class="contact-form">
+            <div class="row">
+                <input type="text" placeholder="Name*" required>
+                <input type="email" placeholder="Email*" required>
+                <textarea placeholder="Message*" rows="5" required></textarea>
+            </div>
+
+            <div class="row">
+                <input type="text" placeholder="Country code*" required>
+                <input type="tel" placeholder="Phone number*" required>
+            </div>
+
+            <div class="row">
+                <input type="text" placeholder="Company*" required>
+                <input type="text" placeholder="Designation">
+            </div>
+
+            <div class="row file-upload">
+                <input type="file" id="file" hidden>
+                <label for="file" class="file-label">Choose File</label>
+                <span class="file-name">No file chosen</span>
+            </div>
+            <p class="file-note">
+                Please upload file with extension: jpeg, jpg, png, pdf, doc, docx, ppt, pptx, xls, xlsx, zip.<br>
+                The uploaded file size should not exceed 2MB.
+            </p>
+            <div class="form-row-full terms">
+                <input type="checkbox" required />
+                By clicking on this you agree to our <a href="#">Terms and Conditions</a> and you have read our <a
+                    href="#">Privacy Policy</a>.
+            </div>
+
+
+
+
+            <div class="row submit-btn">
+                <button type="submit">SUBMIT</button>
+            </div>
+        </form>
+    </div>
+    <script src="script.js"></script>
+
+
+    <!-- page 10  -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-logo-contact">
+                <img src="componylogo.jpg" alt="aress logo" class="footer-logo" />
+                <p><strong>Email:</strong> nikhil915894@gmail.com</p>
+                <p><strong>US:</strong> 9158946646 🇺🇸</p>
+                <p><strong>UK:</strong> 9130090358</p>
+                <p><strong>India:</strong> +91 253 6630701, +91 20 6741 2206 🇮🇳</p>
+            </div>
+
+            <div class="footer-links">
+                <div>
+                    <h4>SERVICES</h4>
+                    <ul>
+                        <li>Digital Transformation</li>
+                        <li>GenAI & Data Engineering</li>
+                        <li>24x7 Technical Support</li>
+                        <li>Cyber Security</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>PLATFORMS</h4>
+                    <ul>
+                        <li>Salesforce</li>
+                        <li>ServiceNow</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>SUCCESS STORIES</h4>
+                    <ul>
+                        <li>Case studies</li>
+                        <li>Testimonials</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>COMPANY</h4>
+                    <ul>
+                        <li>About Us</li>
+                        <li>Our Team</li>
+                        <li>Career</li>
+                        <li>Contact Us</li>
+                        <li>Newsletter Archive</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-badges">
+                <img src="cirtficate.jpg" alt="ISO Certified">
+
+                <img src="cirtficateimg.jpg" alt="Top Mobile App">
+                <p class="small-note">Officially featured as a leading mobile app developer in India</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 Software & Education Technologies (P) Ltd. All rights reserved.</p>
+            <ul class="footer-bottom-links">
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms of Services</a></li>
+                <li><a href="#">Sitemap</a></li>
+                <li><a href="#">Career</a></li>
+            </ul>
+        </div>
+    </footer>
+
+
+</body>
+
+</html>
